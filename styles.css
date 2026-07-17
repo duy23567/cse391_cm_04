@@ -1,0 +1,16 @@
+*, *::before, *::after { box-sizing: border-box; }
+:root { --cm-primary: #0f766e; --cm-bg: #f8fafc; }
+html { scroll-behavior: smooth; } body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--cm-bg); color: #1f2937; }
+.cm-header { background: var(--cm-primary); color: white; padding: 1rem; }
+.cm-nav ul { list-style: none; margin: 0; padding: 0; } .cm-nav a { color: white; text-decoration: none; } .cm-nav a:hover { text-decoration: underline; }
+main, footer { padding: 1rem; } section { margin-block: 1.5rem; }
+.cm-table-wrap { overflow-x: auto; } .cm-table { width: 100%; border-collapse: collapse; background: white; }
+.cm-table th, .cm-table td { padding: .5rem .75rem; border-bottom: 1px solid #e2e8f0; text-align: left; } .cm-table thead { background: var(--cm-primary); color: white; }
+.cm-table tbody tr:nth-child(even) { background: #f1f5f9; } .cm-table tbody tr:hover { background: #ccfbf1; }
+label { display: block; margin-top: .6rem; } input, select, textarea { display: block; width: 100%; max-width: 24rem; padding: .5rem; border: 1px solid #cbd5e1; border-radius: 4px; }
+:focus { outline: 2px solid var(--cm-primary); outline-offset: 2px; } button, .cm-btn { display: inline-block; margin-top: .75rem; border: 0; border-radius: 4px; padding: .6rem 1rem; background: var(--cm-primary); color: white; cursor: pointer; text-decoration: none; }
+img { max-width: 100%; height: auto; } .cm-error { color: #b91c1c; } .cm-success { color: #047857; }
+footer { display: flex; justify-content: space-between; gap: 1rem; background: #e2e8f0; }
+.cm-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; } .cm-nav ul { display: flex; gap: 1.5rem; }
+.cm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.cm-card { display: flex; flex-direction: column; gap: .5rem; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px; background: white; } .cm-card figure { margin: 0; } .cm-card-price { color: var(--cm-primary); font-weight: 700; }
