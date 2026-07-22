@@ -1,7 +1,7 @@
 # CampusMart — Phiếu 04
 
-- Họ tên: _Điền họ tên_
-- MSSV: _Điền MSSV_
+- Họ tên: Nguyễn Đức Duy
+- MSSV: 2151060206
 - Mục tiêu: Flexbox header và Grid catalog 8 card.
 
 ## Chạy bài
